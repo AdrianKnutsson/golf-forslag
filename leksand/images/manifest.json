@@ -1,0 +1,427 @@
+{
+ "foto/bjork-motljus": {
+  "width": 1440,
+  "height": 1440,
+  "widths": [
+   480,
+   960,
+   1440
+  ],
+  "avif": true
+ },
+ "foto/bunker-kvall": {
+  "width": 1024,
+  "height": 768,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "avif": true
+ },
+ "foto/bunkerslag": {
+  "width": 3000,
+  "height": 4000,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/dalgang-kvall": {
+  "width": 5472,
+  "height": 2751,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/damm-bjorkar": {
+  "width": 5472,
+  "height": 3648,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/damm-kvallsljus": {
+  "width": 1536,
+  "height": 384,
+  "widths": [
+   480,
+   960,
+   1536
+  ],
+  "avif": true
+ },
+ "foto/damm-skymning": {
+  "width": 2540,
+  "height": 1451,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/damm-utslag": {
+  "width": 3000,
+  "height": 4000,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/fairway-berg": {
+  "width": 1440,
+  "height": 1800,
+  "widths": [
+   480,
+   960,
+   1440
+  ],
+  "avif": true
+ },
+ "foto/fairway-bjorkar": {
+  "width": 1512,
+  "height": 2016,
+  "widths": [
+   480,
+   960,
+   1512
+  ],
+  "avif": true
+ },
+ "foto/fairway-morgon": {
+  "width": 1512,
+  "height": 2016,
+  "widths": [
+   480,
+   960,
+   1512
+  ],
+  "avif": true
+ },
+ "foto/faltgardas": {
+  "width": 1440,
+  "height": 1080,
+  "widths": [
+   480,
+   960,
+   1440
+  ],
+  "avif": true
+ },
+ "foto/flagga-green": {
+  "width": 1368,
+  "height": 912,
+  "widths": [
+   480,
+   960,
+   1368
+  ],
+  "avif": true
+ },
+ "foto/fontan": {
+  "width": 1421,
+  "height": 640,
+  "widths": [
+   480,
+   960,
+   1421
+  ],
+  "avif": true
+ },
+ "foto/golfstudio": {
+  "width": 5712,
+  "height": 4284,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/green-bunker": {
+  "width": 5472,
+  "height": 3234,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/green-flagga": {
+  "width": 1408,
+  "height": 640,
+  "widths": [
+   480,
+   960,
+   1408
+  ],
+  "avif": true
+ },
+ "foto/hal-14": {
+  "width": 2048,
+  "height": 1536,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/hostlonn": {
+  "width": 1512,
+  "height": 2016,
+  "widths": [
+   480,
+   960,
+   1512
+  ],
+  "avif": true
+ },
+ "foto/hundkex-stig": {
+  "width": 1408,
+  "height": 640,
+  "widths": [
+   480,
+   960,
+   1408
+  ],
+  "avif": true
+ },
+ "foto/infart-skylt": {
+  "width": 1360,
+  "height": 907,
+  "widths": [
+   480,
+   960,
+   1360
+  ],
+  "avif": true
+ },
+ "foto/junior-sving": {
+  "width": 984,
+  "height": 656,
+  "widths": [
+   480,
+   960,
+   984
+  ],
+  "avif": true
+ },
+ "foto/klubbhus": {
+  "width": 4000,
+  "height": 3000,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/kvallssol-bjorkar": {
+  "width": 1440,
+  "height": 1490,
+  "widths": [
+   480,
+   960,
+   1440
+  ],
+  "avif": true
+ },
+ "foto/langa-skuggor": {
+  "width": 1536,
+  "height": 2048,
+  "widths": [
+   480,
+   960,
+   1536
+  ],
+  "avif": true
+ },
+ "foto/marc": {
+  "width": 173,
+  "height": 200,
+  "widths": [
+   173
+  ],
+  "avif": true
+ },
+ "foto/morgondimma-bunker": {
+  "width": 6210,
+  "height": 3936,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/motljus-tallar": {
+  "width": 1024,
+  "height": 768,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "avif": true
+ },
+ "foto/nackrosdamm": {
+  "width": 2048,
+  "height": 957,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/ovningsgreen": {
+  "width": 2016,
+  "height": 1512,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/range": {
+  "width": 2016,
+  "height": 1512,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/shopen": {
+  "width": 829,
+  "height": 685,
+  "widths": [
+   480,
+   829
+  ],
+  "avif": true
+ },
+ "foto/solnedgang-fairway": {
+  "width": 2365,
+  "height": 1330,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/spegeldamm": {
+  "width": 5472,
+  "height": 3126,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/spelare-bagar": {
+  "width": 4000,
+  "height": 3000,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/stig-berg": {
+  "width": 2365,
+  "height": 1330,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/tall-morgon": {
+  "width": 4032,
+  "height": 3024,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ },
+ "foto/tallar-skugga": {
+  "width": 1536,
+  "height": 2048,
+  "widths": [
+   480,
+   960,
+   1536
+  ],
+  "avif": true
+ },
+ "foto/toptracer": {
+  "width": 934,
+  "height": 653,
+  "widths": [
+   480,
+   934
+  ],
+  "avif": true
+ },
+ "boende/dalecarlia": {
+  "width": 716,
+  "height": 1000,
+  "widths": [
+   480,
+   716
+  ],
+  "avif": true
+ },
+ "boende/green-hotel": {
+  "width": 1024,
+  "height": 768,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "avif": true
+ },
+ "boende/klockargarden": {
+  "width": 1280,
+  "height": 853,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "avif": true
+ },
+ "boende/leksand-resort": {
+  "width": 2160,
+  "height": 1440,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "avif": true
+ }
+}
