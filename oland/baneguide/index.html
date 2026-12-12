@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="da">
+<head><meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baneguide – Øland Golfklub (forslag)</title>
+  <meta name="description" content="Baneguide for Øland Golfklubs 18 huller: film, par, længder og beskrivelse hul for hul.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%232F4A3A'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23E9B44C' font-family='Georgia'%3E%C3%98%3C/text%3E%3C/svg%3E">
+  <script type="module" crossorigin src="/golf-forslag/oland/assets/baneguide-DeHqX6Pz.js"></script>
+  <link rel="modulepreload" crossorigin href="/golf-forslag/oland/assets/main-EiHPrvhd.js">
+  <link rel="stylesheet" crossorigin href="/golf-forslag/oland/assets/main-rq9jjyt3.css">
+</head>
+<body>
+  <a class="skip" href="#main">Gå til indhold</a>
+  <main id="main">
+    <header class="guide-top wrap">
+      <h1>Baneguiden</h1>
+      <p class="lead hide-m">18 huller, hul for hul. Vælg et hul i nummerrækken eller med pilene, eller swipe på filmen.</p>
+    </header>
+
+    <section class="guide sec" id="guide" aria-labelledby="guide-titel">
+      <div class="wrap">
+        <h2 id="guide-titel" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Hulguiden</h2>
+
+        <p class="note" data-exempel-ruta hidden style="margin:0 0 14px">Eksempeltilstand: film og hulinfo er fra Storsjöbygdens GK. Klubbens egne oplysninger står i tabellen nedenfor og under knappen "Se klubbens nuværende film".</p>
+
+        <div class="guide-spel">
+          <div class="film-yta" id="film">
+            <video id="film-video" muted loop playsinline preload="metadata" autoplay aria-label="Flyover-film for det valgte hul, spiller uden lyd"></video>
+            <span class="film-tagg" id="film-tagg" hidden></span>
+            <div class="placering" id="film-placering" hidden>
+              <div>
+                <strong>AI-flyover kommer snart</strong>
+                <span>Klubbens nuværende film for hullet ligger under knappen.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="guide-nav">
+            <ol class="nummer-rad" id="nummer-rad" aria-label="Vælg hul"></ol>
+            <button type="button" class="pil" id="forrige" aria-label="Forrige hul">&larr;</button>
+            <p class="nav-prog" id="nav-prog">Hul 1 af 18</p>
+            <button type="button" class="pil" id="naeste" aria-label="Næste hul">&rarr;</button>
+          </div>
+
+          <div class="hol-info" aria-live="polite">
+            <div class="hol-rubrik">
+              <span class="hol-nr" id="hol-nr">1</span>
+              <span class="hol-namn" id="hol-namn">Oxholm-sløjfen</span>
+            </div>
+            <p class="note" id="hol-etikett" style="margin:6px 0 0">Øland Golfbane</p>
+            <ul class="hol-data" aria-label="Hullets data">
+              <li><span>Par</span><strong id="hol-par">3</strong></li>
+              <li><span>Index</span><strong id="hol-index">15</strong></li>
+              <li><span>Gul tee</span><strong id="hol-gul">170</strong></li>
+              <li><span>Rød tee</span><strong id="hol-rod">151</strong></li>
+            </ul>
+            <p class="hol-text" id="hol-text">–</p>
+            <button type="button" class="knapp knapp--linje hol-knapp" id="klubb-knapp" data-hal="0">Se klubbens nuværende film</button>
+          </div>
+        </div>
+        <p class="note hide-m" style="margin-top:14px">Tip: piletasterne ← og → skifter hul, når hulguiden er på skærmen, og fokus ikke står i et tekstfelt.</p>
+      </div>
+    </section>
+
+    <section class="sec sec--kalk2" aria-labelledby="tabell">
+      <div class="wrap">
+        <h2 id="tabell">Scorekort: klubbens egne uppgifter</h2>
+        <p class="lead">Så står banen på klubbens sajt. Gul og rød tee, par og index (HCP) for hvert hul.</p>
+        <div class="tabell-wrap">
+          <table class="tabell">
+            <thead><tr><th scope="col">Hul</th><th scope="col">Sløjfe</th><th scope="col" class="num">Par</th><th scope="col" class="num">Index</th><th scope="col" class="num">Gul tee</th><th scope="col" class="num">Rød tee</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Oxholm</td><td class="num">3</td><td class="num">15</td><td class="num">170 m</td><td class="num">151 m</td></tr>
+              <tr><td>2</td><td>Oxholm</td><td class="num">4</td><td class="num">1</td><td class="num">416 m</td><td class="num">368 m</td></tr>
+              <tr><td>3</td><td>Oxholm</td><td class="num">5</td><td class="num">7</td><td class="num">456 m</td><td class="num">416 m</td></tr>
+              <tr><td>4</td><td>Oxholm</td><td class="num">3</td><td class="num">11</td><td class="num">191 m</td><td class="num">177 m</td></tr>
+              <tr><td>5</td><td>Oxholm</td><td class="num">5</td><td class="num">3</td><td class="num">431 m</td><td class="num">386 m</td></tr>
+              <tr><td>6</td><td>Oxholm</td><td class="num">3</td><td class="num">17</td><td class="num">139 m</td><td class="num">122 m</td></tr>
+              <tr><td>7</td><td>Oxholm</td><td class="num">4</td><td class="num">15</td><td class="num">310 m</td><td class="num">282 m</td></tr>
+              <tr><td>8</td><td>Oxholm</td><td class="num">4</td><td class="num">9</td><td class="num">309 m</td><td class="num">278 m</td></tr>
+              <tr><td>9</td><td>Oxholm</td><td class="num">4</td><td class="num">5</td><td class="num">385 m</td><td class="num">353 m</td></tr>
+              <tr><td>10</td><td>Ulvedybet</td><td class="num">4</td><td class="num">10</td><td class="num">245 m</td><td class="num">226 m</td></tr>
+              <tr><td>11</td><td>Ulvedybet</td><td class="num">4</td><td class="num">2</td><td class="num">312 m</td><td class="num">292 m</td></tr>
+              <tr><td>12</td><td>Ulvedybet</td><td class="num">5</td><td class="num">8</td><td class="num">462 m</td><td class="num">440 m</td></tr>
+              <tr><td>13</td><td>Ulvedybet</td><td class="num">3</td><td class="num">16</td><td class="num">129 m</td><td class="num">115 m</td></tr>
+              <tr><td>14</td><td>Ulvedybet</td><td class="num">4</td><td class="num">6</td><td class="num">319 m</td><td class="num">294 m</td></tr>
+              <tr><td>15</td><td>Ulvedybet</td><td class="num">3</td><td class="num">12</td><td class="num">119 m</td><td class="num">119 m</td></tr>
+              <tr><td>16</td><td>Ulvedybet</td><td class="num">3</td><td class="num">14</td><td class="num">137 m</td><td class="num">132 m</td></tr>
+              <tr><td>17</td><td>Ulvedybet</td><td class="num">4</td><td class="num">18</td><td class="num">231 m</td><td class="num">214 m</td></tr>
+              <tr><td>18</td><td>Ulvedybet</td><td class="num">4</td><td class="num">4</td><td class="num">320 m</td><td class="num">295 m</td></tr>
+              <tr><th scope="row">Total</th><td></td><th scope="row" class="num">69</th><td></td><th class="num">5.081 m</th><th class="num">4.660 m</th></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Hul 1 til 9 er Oxholm-sløjfen og hul 10 til 18 er Ulvedybet. Konverteringstabeller for damer og herrer findes på <a href="/golf-forslag/oland/banen/">banesiden</a>. Der er junior-teesteder (orange) på 18-hulsbanen, og deres konvertering findes på opslagstavlen eller i Golfbox.</p>
+        <p class="note">Klubbens egen film for hvert hul er på <a href="https://oeland-golfklub.dk/banen/baneguide/">klubbens nuværende sajt</a>. Filmene er optaget som droneoptagelser, og klubben oplyser, at de er fra vinteren 2019. Klubbens side har også en præsentationsvideo fra juli 2025.</p>
+      </div>
+    </section>
+
+    <dialog class="klubb-film-dialog" id="klubb-film" aria-labelledby="klubb-film-titel">
+      <div class="stang">
+        <strong id="klubb-film-titel" data-titel>Hul 1: klubbens nuværende film</strong>
+        <button type="button" data-stang>Luk</button>
+      </div>
+      <video playsinline controls preload="none"></video>
+    </dialog>
+  </main>
+</body>
+</html>
